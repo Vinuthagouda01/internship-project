@@ -4,12 +4,12 @@ import base64
 
 client = OpenAI()
 
-st.title("AI-Powered Dermatology Assistant 🧑‍⚕️")
+st.title("AI-Powered Crop health assistant")
 
-uploaded_file = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png"])
+uploaded_file = st.file_uploader("Upload Crop Image", type=["jpg", "jpeg", "png"])
 
 if uploaded_file is not None:
-    st.image(uploaded_file, caption="Uploaded Image", use_container_width=True)
+    st.image(uploaded_file, caption="Uploaded Crop Image", use_container_width=True)
 
     if st.button("Analyze"):
         with st.spinner("Analyzing image... ⏳"):
@@ -22,7 +22,7 @@ if uploaded_file is not None:
                 messages=[
                     {
                         "role": "system",
-                        "content": "You are a dermatologist assistant. Analyze the image and suggest possible conditions (not a medical diagnosis)."
+                        "content": "You are a Crop health assistant. Analyze the Crop Image and suggest possible conditions (not a medical diagnosis)."
                     },
                     {
                         "role": "user",
